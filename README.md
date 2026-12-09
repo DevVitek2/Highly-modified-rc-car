@@ -1,1 +1,61 @@
 # Highly-modified-rc-car
+
+A heavily upgraded **WLtoys 144001** (1/14 4WD) used as a ground test vehicle
+for our avionics boards (PCB 2 "RODIAS"). Most of the drivetrain and
+suspension uses metal upgrade parts. The car runs on a 2S LiPo, uses a
+6-channel 2.4 GHz radio and has active motor cooling.
+
+## Base vehicle
+
+- **WLtoys 144001**: the chassis, motor, ESC and the remaining stock parts
+  come from this kit.
+
+## Components (current setup)
+
+All parts were bought on AliExpress. The **Paid** column is the order total,
+including shipping and VAT. Two parts are not in the order history, so their
+price is the current listing price, marked with \*.
+
+| # | Part | Variant | Item price | Paid | Link |
+|---|------|---------|-----------:|-----:|------|
+| 1 | Metal front + rear shock tower plate | Purple | 263.89 Kč | 263.89 Kč\* | [link](https://www.aliexpress.com/item/1005008757339455.html) |
+| 2 | Metal drive shafts, 4 pcs | Black | 131.89 Kč | 131.89 Kč\* | [link](https://www.aliexpress.com/item/1005005312257510.html) |
+| 3 | NEEBRC 36 mm metal motor heatsink | Red | 65.95 Kč | 65.95 Kč | [link](https://www.aliexpress.com/item/1005007605056935.html) |
+| 4 | Motor cooling fan 25×25 mm, 5–12 V | 25×25 mm | 85.55 Kč | 85.55 Kč | [link](https://www.aliexpress.com/item/1005006103073146.html) |
+| 5 | PVC fan dust filter mesh, 5 pcs | 40 mm, black | 43.05 Kč | 43.05 Kč | [link](https://www.aliexpress.com/item/33019940618.html) |
+| 6 | DSPOWER 21 g micro digital steering servo | 21 g, JST 1.25, 3-wire | 220.84 Kč | 220.84 Kč | [link](https://www.aliexpress.com/item/1005010052159073.html) |
+| 7 | DumboRC X6 6-ch 2.4 GHz transmitter | with X6DCG receiver | 749.33 Kč | 920.06 Kč | [link](https://www.aliexpress.com/item/1005009611285485.html) |
+| 8 | TERANTY 2S LiPo 7.4 V | 3000 mAh 45C, T-plug | 311.34 Kč | 346.79 Kč | [link](https://www.aliexpress.com/item/1005009194983989.html) |
+| 9 | Front/rear tie rod + servo link set, 7 pcs | variant C | 116.93 Kč | 165.97 Kč | [link](https://www.aliexpress.com/item/1005010674265125.html) |
+| 10 | Front/rear tie rod + servo link set | variant A | 68.50 Kč | 117.54 Kč | [link](https://www.aliexpress.com/item/1005010684409292.html) |
+| 11 | WLtoys 144001 2S LiPo 7.4 V (upgraded) | 3500 mAh | 302.72 Kč | 398.16 Kč | [link](https://www.aliexpress.com/item/1005001447017282.html) |
+| 12 | Metal oil-filled shock absorbers, 4 pcs | Red | 194.24 Kč | 194.24 Kč | [link](https://www.aliexpress.com/item/1005004918562703.html) |
+| 13 | Metal gearbox / differential housing, 2 pcs | Red | 156.19 Kč | 199.37 Kč | [link](https://www.aliexpress.com/item/1005008006074870.html) |
+| 14 | Metal swing arms, steering cups + bearings, 6-pack | Red | 345.98 Kč | 345.98 Kč | [link](https://www.aliexpress.com/item/1005005908257297.html) |
+
+## Cost
+
+| | Amount |
+|---|---:|
+| Upgrade parts, item prices only | 3,056.40 Kč |
+| Shipping + VAT | 442.88 Kč |
+| **Upgrade parts, total paid** | **3,499.28 Kč** (≈ €140) |
+| WLtoys 144001 base car | _TBD_ |
+| 3D-printed parts (filament only) | negligible |
+
+The total covers the parts listed above. It does not include the base car or
+the avionics boards under test. Prices are from orders placed between
+Feb 2025 and Apr 2026.
+
+## Custom 3D-printed parts
+
+The batteries and electronics did not fit inside the stock body shell and
+the stock inner plastic parts. These parts were therefore redesigned and
+3D printed:
+
+- **Body / case**: replaces the stock body shell
+- **Middle plate**: the main inner plate, raised to make room for the battery
+- **Front and rear L-brackets (tail mounts)**: mount the platform to the shock towers
+- **Bumper / nose**
+
+The 3D designs (STL and Blender sources) will be added to this repo later.

@@ -53,9 +53,28 @@ The batteries and electronics did not fit inside the stock body shell and
 the stock inner plastic parts. These parts were therefore redesigned and
 3D printed:
 
-- **Body / case**: replaces the stock body shell
+- **Body / case**: replaces the stock body shell (not in this repo)
 - **Middle plate**: the main inner plate, raised to make room for the battery
 - **Front and rear L-brackets (tail mounts)**: mount the platform to the shock towers
+- **Sidewalls**: left and right
 - **Bumper / nose**
 
-The 3D designs (STL and Blender sources) will be added to this repo later.
+![The six platform parts in Blender](parts.png)
+
+### Files (latest versions)
+
+| Part | File | Size (mm) |
+|---|---|---|
+| Middle plate v3 | `stl/middle_v3.stl` | 166 × 72 × 9 |
+| Bumper nose v1 | `stl/bumper_nose_v1.stl` | 37 × 115 × 45 |
+| Sidewall left (low) | `stl/Sidewall_L_low.stl` | 156 × 35 × 15 |
+| Sidewall right (low) | `stl/Sidewall_R_low.stl` | 141 × 24 × 15 |
+| Tail mount v3, front | `stl/tail_mount_v3_front.stl` | 34 × 30 × 40 |
+| Tail mount v3, rear | `stl/tail_mount_v3_rear.stl` | 34 × 30 × 40 |
+
+- **Tail mounts:** the tower face has 2 holes, spaced 13.5 mm on the front
+  mount and 18 mm on the rear one.
+- `all_parts.blend` has all six parts in one Blender file.
+- `bumper_nose.py` is the Blender script that generates the bumper nose from
+  the original bumper STL. That STL is not in this repo. Change `SRC` / `OUT`
+  to your own paths before running it.

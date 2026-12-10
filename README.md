@@ -5,6 +5,22 @@ for our avionics boards (PCB 2 "RODIAS"). Most of the drivetrain and
 suspension uses metal upgrade parts. The car runs on a 2S LiPo, uses a
 6-channel 2.4 GHz radio and has active motor cooling.
 
+<p align="center">
+  <img src="images/car_side.jpg" width="49%" alt="Side view">
+  <img src="images/car_angle.jpg" width="49%" alt="Three-quarter view">
+  <img src="images/car_top.jpg" width="49%" alt="Top view">
+  <img src="images/car_end.jpg" width="49%" alt="End view">
+</p>
+
+The photos show the car **without the case**, so the electronics are exposed.
+The case, the bumper and further changes will be added later. These changes will
+be significant, but the overall layout is likely to stay the same.
+
+<p align="center">
+  <img src="images/core_parts_blender.png" width="90%" alt="Core 3D-printed parts in Blender">
+</p>
+<p align="center"><em>Core 3D-printed parts in Blender: middle plate, two sidewalls and the two tail mounts.</em></p>
+
 ## Base vehicle
 
 - **WLtoys 144001**: the chassis, motor, ESC and the remaining stock parts
@@ -53,20 +69,17 @@ The batteries and electronics did not fit inside the stock body shell and
 the stock inner plastic parts. These parts were therefore redesigned and
 3D printed:
 
-- **Body / case**: replaces the stock body shell (not in this repo)
+- **Body / case**: replaces the stock body shell (not in this repo yet)
 - **Middle plate**: the main inner plate, raised to make room for the battery
 - **Front and rear L-brackets (tail mounts)**: mount the platform to the shock towers
 - **Sidewalls**: left and right
-- **Bumper / nose**
+- **Bumper / nose**: will be redone together with the case
 
-![The six platform parts in Blender](parts.png)
-
-### Files (latest versions)
+### Core parts (latest versions)
 
 | Part | File | Size (mm) |
 |---|---|---|
 | Middle plate v3 | `stl/middle_v3.stl` | 166 × 72 × 9 |
-| Bumper nose v1 | `stl/bumper_nose_v1.stl` | 37 × 115 × 45 |
 | Sidewall left (low) | `stl/Sidewall_L_low.stl` | 156 × 35 × 15 |
 | Sidewall right (low) | `stl/Sidewall_R_low.stl` | 141 × 24 × 15 |
 | Tail mount v3, front | `stl/tail_mount_v3_front.stl` | 34 × 30 × 40 |
@@ -74,7 +87,11 @@ the stock inner plastic parts. These parts were therefore redesigned and
 
 - **Tail mounts:** the tower face has 2 holes, spaced 13.5 mm on the front
   mount and 18 mm on the rear one.
-- `all_parts.blend` has all six parts in one Blender file.
-- `bumper_nose.py` is the Blender script that generates the bumper nose from
-  the original bumper STL. That STL is not in this repo. Change `SRC` / `OUT`
-  to your own paths before running it.
+
+### Other files
+
+- `stl/bumper_nose_v1.stl` and `bumper_nose.py`: the current bumper nose. It is
+  not part of the core and will be reworked when the case is added. The script
+  builds the nose in Blender from the original bumper STL, which is not in this
+  repo. Change `SRC` / `OUT` to your own paths before running it.
+- `all_parts.blend`: the five core parts and the bumper in one Blender file.

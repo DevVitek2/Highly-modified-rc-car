@@ -56,12 +56,13 @@ price is the current listing price, marked with \*.
 | Upgrade parts, item prices only | 3,056.40 Kč |
 | Shipping + VAT | 442.88 Kč |
 | **Upgrade parts, total paid** | **3,499.28 Kč** (≈ €140) |
-| WLtoys 144001 base car | _TBD_ |
+| WLtoys 144001 base car | 2,700.00 Kč |
 | 3D-printed parts (filament only) | negligible |
+| **Total (base car + upgrades)** | **6,199.28 Kč** (≈ €250) |
 
-The total covers the parts listed above. It does not include the base car or
-the avionics boards under test. Prices are from orders placed between
-Feb 2025 and Apr 2026.
+The total covers the base car and the upgrade parts listed above. It does not
+include the avionics boards under test. Upgrade prices are from orders placed
+between Feb 2025 and Apr 2026.
 
 ## Custom 3D-printed parts
 

@@ -70,11 +70,11 @@ The batteries and electronics did not fit inside the stock body shell and
 the stock inner plastic parts. These parts were therefore redesigned and
 3D printed:
 
-- **Body / case**: replaces the stock body shell (not in this repo yet)
+- **Body / case**: replaces the stock body shell (not used on the current model)
 - **Middle plate**: the main inner plate, raised to make room for the battery
 - **Front and rear L-brackets (tail mounts)**: mount the platform to the shock towers
 - **Sidewalls**: left and right
-- **Bumper / nose**: will be redone together with the case
+- **Bumper / nose**: not used on the current model; will be redone together with the case
 
 ### Core parts (latest versions)
 
@@ -89,10 +89,20 @@ the stock inner plastic parts. These parts were therefore redesigned and
 - **Tail mounts:** the tower face has 2 holes, spaced 13.5 mm on the front
   mount and 18 mm on the rear one.
 
+### Not in use (`stl_not_in_use/`)
+
+Earlier designs that are **not used on the current model**. They are kept for
+reference and as inspiration for the new case and bumper.
+
+| Part | File | Size (mm) |
+|---|---|---|
+| Case v3 | `stl_not_in_use/case_v3.stl` | 210 × 117 × 60 |
+| Bumper nose v1 | `stl_not_in_use/bumper_nose_v1.stl` | 37 × 115 × 45 |
+
+- `stl_not_in_use/bumper_nose.py` builds the bumper nose in Blender from the
+  original bumper STL, which is not in this repo. Change `SRC` / `OUT` to your
+  own paths before running it.
+
 ### Other files
 
-- `stl/bumper_nose_v1.stl` and `bumper_nose.py`: the current bumper nose. It is
-  not part of the core and will be reworked when the case is added. The script
-  builds the nose in Blender from the original bumper STL, which is not in this
-  repo. Change `SRC` / `OUT` to your own paths before running it.
-- `all_parts.blend`: the five core parts and the bumper in one Blender file.
+- `all_parts.blend`: the five core parts and the old bumper in one Blender file.
